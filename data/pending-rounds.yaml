@@ -20,6 +20,69 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Zurich-based nextesy raises €9.48 million to put business administration
+    on autopilot with AI agents
+  url: https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/
+  source: eu-startups
+  date_found: '2026-11-27'
+  parsed_company: Zurich-based nextesy
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Profitable French startup Korben raises €10.2 million to give Europe control
+    over its robots’ brains
+  url: https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/
+  source: eu-startups
+  date_found: '2026-11-27'
+  parsed_company: Profitable French startup Korben
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin
+    assessment to cancer surgery
+  url: https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/
+  source: eu-startups
+  date_found: '2026-11-27'
+  parsed_company: Dutch startup SPCTR
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects
+    epileptic seizures during sleep
+  url: https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/
+  source: eu-startups
+  date_found: '2026-11-27'
+  parsed_company: Lisbon’s Lampsy Health
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Swiss startup Synature secures €5.48 million to turn animal sounds into actionable
+    biodiversity data using AI
+  url: https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/
+  source: eu-startups
+  date_found: '2026-11-26'
+  parsed_company: Swiss startup Synature
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Warsaw-based WaterSense secures €5.75 million to make sense of Europe’s water
+    using AI and satellite data
+  url: https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/
+  source: eu-startups
+  date_found: '2026-11-26'
+  parsed_company: Warsaw-based WaterSense
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: ARK Capture Solutions raises over €5.4 million to scale all-electric CO2
+    capture from industrial flue gases
+  url: https://www.eu-startups.com/2026/11/ark-capture-solutions-raises-over-e5-4-million-to-scale-all-electric-co2-capture-from-industrial-flue-gases/
+  source: eu-startups
+  date_found: '2026-11-26'
+  parsed_company: ARK Capture Solutions
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Payhawk and Dronamics backer Eleven secures €57 million first close of its
     fourth fund, targets €100 million
   url: https://www.eu-startups.com/2026/11/payhawk-and-dronamics-backer-eleven-secures-e57-million-first-close-of-its-fourth-fund-targets-e100-million/
@@ -35,6 +98,15 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-25'
   parsed_company: London-based Bound
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Salvia BioElectronics secures €25 million from EIB to tackle resistant migraine
+    with ultra-thin implants
+  url: https://www.eu-startups.com/2026/11/eindhovens-salvia-bioelectronics-secures-e25-million-from-eib-to-tackle-resistant-migraine-with-ultra-thin-implants/
+  source: eu-startups
+  date_found: '2026-11-25'
+  parsed_company: Salvia BioElectronics
   parsed_amount: null
   parsed_round: null
   status: pending
@@ -797,77 +869,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-03'
   parsed_company: Tallia
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Turning pollution into everyday products – Southampton’s Virdi raises €2.6
-    million to transform waste
-  url: https://www.eu-startups.com/2026/11/turning-pollution-into-everyday-products-southamptons-virdi-raises-e2-6-million-to-transform-waste/
-  source: eu-startups
-  date_found: '2026-11-03'
-  parsed_company: Turning pollution into everyday products – Southampton’s Virdi
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Evertrue Capital raises €15 million debut fund backed by British Business
-    Bank and Phoenix Court
-  url: https://www.eu-startups.com/2026/11/4-evertrue-capital-raises-e15-million-debut-fund-backed-by-british-business-bank-and-phoenix-court/
-  source: eu-startups
-  date_found: '2026-11-03'
-  parsed_company: Evertrue Capital
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: FreightTech startup Conlio secures €6.4 million to expand AI-powered financial
-    automation across Europe
-  url: https://www.eu-startups.com/2026/11/freighttech-startup-conlio-secures-e6-4-million-to-expand-ai-powered-financial-automation-across-europe/
-  source: eu-startups
-  date_found: '2026-11-03'
-  parsed_company: FreightTech startup Conlio
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Following Austria’s first commercial satellite launch, Tumbleweed raises
-    €6.9 million to accelerate space missions
-  url: https://www.eu-startups.com/2026/11/following-austrias-first-commercial-satellite-launch-tumbleweed-raises-e6-9-million-to-accelerate-space-missions/
-  source: eu-startups
-  date_found: '2026-11-03'
-  parsed_company: Following Austria’s first commercial satellite launch, Tumbleweed
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Porto’s female-led startup Seamoretech secures €1.1 million to turn desalination
-    brine into freshwater and critical minerals
-  url: https://www.eu-startups.com/2026/11/portos-seamoretech-secures-e1-1-million-to-turn-desalination-brine-into-freshwater-and-critical-minerals/
-  source: eu-startups
-  date_found: '2026-11-02'
-  parsed_company: Porto’s female-led startup Seamoretech
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Northwood Space raises $375M Series C at a $2B valuation from a16z and DFJ
-    Growth
-  url: https://techcrunch.com/2026/11/02/northwood-space-raises-375m-series-c-at-a-2b-valuation-from-a16z-and-dfj-growth/
-  source: techcrunch
-  date_found: '2026-11-02'
-  parsed_company: Northwood Space
-  parsed_amount: $375M
-  parsed_round: Series C
-  status: pending
-- title: 'More Money, Fewer Checks: These 3 Charts Show The Divide Behind VC’s Record
-    Funding Year'
-  url: https://news.crunchbase.com/venture/q3-2026-charts-funding-amounts-vs-round-counts/
-  source: crunchbase
-  date_found: '2026-11-02'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: The AlleyWatch October 2026 New York Venture Capital Funding Report
-  url: https://alleywatch.com/2026/11/new-york-venture-capital-october-2026/
-  source: alleywatch
-  date_found: '2026-11-02'
-  parsed_company: null
   parsed_amount: null
   parsed_round: null
   status: pending
