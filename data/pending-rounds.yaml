@@ -28,6 +28,14 @@ pending_rounds:
   parsed_amount: $75M
   parsed_round: null
   status: pending
+- title: 'The New York Tech Daily Funding Report: 11/30/2026'
+  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-30-2026/
+  source: alleywatch
+  date_found: '2026-11-30'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Zurich-based nextesy raises €9.48 million to put business administration
     on autopilot with AI agents
   url: https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/
@@ -861,14 +869,5 @@ pending_rounds:
   date_found: '2026-11-04'
   parsed_company: Leipzig-based JawBuddy
   parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: China’s Largest Startup Deal Ever Lifts Global Venture Funding To $59B In
-    October
-  url: https://news.crunchbase.com/venture/october-2026-global-startup-funding-strong-china-deepseek/
-  source: crunchbase
-  date_found: '2026-11-03'
-  parsed_company: null
-  parsed_amount: $59B
   parsed_round: null
   status: pending
