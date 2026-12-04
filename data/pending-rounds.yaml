@@ -20,6 +20,84 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: T. Rowe Price raises $880M for late-stage startups
+  url: https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/
+  source: techcrunch
+  date_found: '2026-12-04'
+  parsed_company: T. Rowe Price
+  parsed_amount: $880M
+  parsed_round: null
+  status: pending
+- title: Danish podcast platform Podimo raises €31 million and makes fifth acquisition
+    with Berlin’s CampfireFM
+  url: https://www.eu-startups.com/2026/12/danish-podcast-platform-podimo-raises-e31-million-and-makes-fifth-acquisition-with-berlins-campfirefm/
+  source: eu-startups
+  date_found: '2026-12-04'
+  parsed_company: Danish podcast platform Podimo
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Inference startup Baseten raises $3B at $30B valuation
+  url: https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
+  source: techcrunch
+  date_found: '2026-12-03'
+  parsed_company: Inference startup Baseten
+  parsed_amount: $3B
+  parsed_round: null
+  status: pending
+- title: 'The New York Tech Daily Funding Report: 12/3/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-3-2026/
+  source: alleywatch
+  date_found: '2026-12-03'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Zürich’s Planted secures €20 million from EIB to expand production in Germany
+    and create over 100 jobs
+  url: https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/
+  source: eu-startups
+  date_found: '2026-12-03'
+  parsed_company: Zürich’s Planted
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion
+    valuation
+  url: https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/
+  source: eu-startups
+  date_found: '2026-12-03'
+  parsed_company: Cybersecurity unicorn Aikido Security
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate
+    safe AI adoption in healthcare
+  url: https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/
+  source: eu-startups
+  date_found: '2026-12-03'
+  parsed_company: NHS doctor and ex-Palantir engineer’s Assuric
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Finnish MedTech Askel Healthcare raises €10 million to advance biodegradable
+    knee cartilage repair implant
+  url: https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/
+  source: eu-startups
+  date_found: '2026-12-03'
+  parsed_company: Finnish MedTech Askel Healthcare
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Suprema raises €25 million to scale superconducting tape production for fusion,
+    power grids and AI data centres
+  url: https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/
+  source: eu-startups
+  date_found: '2026-12-03'
+  parsed_company: Suprema
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed
   url: https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
   source: techcrunch
@@ -787,83 +865,5 @@ pending_rounds:
   date_found: '2026-11-05'
   parsed_company: null
   parsed_amount: $1.6B
-  parsed_round: null
-  status: pending
-- title: Germany’s VÆRIDION raises €124 million to bring electric regional flights
-    closer to reality
-  url: https://www.eu-startups.com/2026/11/germanys-vaeridion-raises-e124-million-to-bring-electric-regional-flights-closer-to-reality/
-  source: eu-startups
-  date_found: '2026-11-05'
-  parsed_company: Germany’s VÆRIDION
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Stockholm’s Green Voltis raises €13.5 million to operate and trade battery
-    storage across European power markets using AI
-  url: https://www.eu-startups.com/2026/11/stockholms-green-voltis-raises-e13-5-million-to-operate-and-trade-battery-storage-across-european-power-markets-using-ai/
-  source: eu-startups
-  date_found: '2026-11-05'
-  parsed_company: Stockholm’s Green Voltis
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Barcelona’s Kabilio raises €10 million to deploy its AI accounting agent
-    as client base nears 500 firms
-  url: https://www.eu-startups.com/2026/11/barcelonas-kabilio-raises-e10-million-to-deploy-its-ai-accounting-agent-as-client-base-nears-500-firms/
-  source: eu-startups
-  date_found: '2026-11-05'
-  parsed_company: Barcelona’s Kabilio
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Sequoia Capital raises around €8.9 billion in new funds and closes London
-    office; most local partners opt to stay in Europe
-  url: https://www.eu-startups.com/2026/11/sequoia-capital-raises-around-e8-9-billion-in-new-funds-and-closes-london-office-most-local-partners-opt-to-stay-in-europe/
-  source: eu-startups
-  date_found: '2026-11-05'
-  parsed_company: Sequoia Capital
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'The New York Startup Daily Funding Report: 11/5/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-startup-daily-funding-report-11-5-2026/
-  source: alleywatch
-  date_found: '2026-11-05'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Manchester-based Crediflow AI secures €1.8 million to automate commercial
-    loan processing
-  url: https://www.eu-startups.com/2026/11/manchester-based-crediflow-ai-secures-e1-8-million-to-automate-commercial-loan-processing/
-  source: eu-startups
-  date_found: '2026-11-04'
-  parsed_company: Manchester-based Crediflow AI
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Titan OS raises $46 million to expand its smart TV OS internationally
-  url: https://techcrunch.com/2026/11/04/titan-os-raises-46-million-to-expand-its-smart-tv-os-internationally/
-  source: techcrunch
-  date_found: '2026-11-04'
-  parsed_company: Titan OS
-  parsed_amount: $46M
-  parsed_round: null
-  status: pending
-- title: 'Crunchbase Data: Less Than 2% Of 2026 Venture Funding Went To Post-Election
-    Red States'
-  url: https://news.crunchbase.com/venture/2026-post-election-funding-red-states-drops/
-  source: crunchbase
-  date_found: '2026-11-04'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: The October 2026 US Venture Capital Funding Report
-  url: https://alleywatch.com/2026/11/us-venture-capital-statistics-october-2026/
-  source: alleywatch
-  date_found: '2026-11-04'
-  parsed_company: null
-  parsed_amount: null
   parsed_round: null
   status: pending
