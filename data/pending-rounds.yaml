@@ -37,6 +37,23 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: 'The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy
+    Lineup'
+  url: https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/
+  source: crunchbase
+  date_found: '2026-12-04'
+  parsed_company: null
+  parsed_amount: $3B
+  parsed_round: null
+  status: pending
+- title: Biotech Startup Funding Hits Highest Level In Four Years
+  url: https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/
+  source: crunchbase
+  date_found: '2026-12-04'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Inference startup Baseten raises $3B at $30B valuation
   url: https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
   source: techcrunch
@@ -96,6 +113,23 @@ pending_rounds:
   date_found: '2026-12-03'
   parsed_company: Suprema
   parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: 'Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters
+    To The U.S.'
+  url: https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/
+  source: crunchbase
+  date_found: '2026-12-03'
+  parsed_company: Brazil’s Fly Media
+  parsed_amount: $10M
+  parsed_round: null
+  status: pending
+- title: 11 Companies Raised More Than Half Of November’s $50B In Startup Funding
+  url: https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/
+  source: crunchbase
+  date_found: '2026-12-03'
+  parsed_company: null
+  parsed_amount: $50B
   parsed_round: null
   status: pending
 - title: Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed
@@ -832,38 +866,4 @@ pending_rounds:
   parsed_company: DDC Enterprise
   parsed_amount: null
   parsed_round: Series A
-  status: pending
-- title: Osisko Metals Closes C$25 Million Flow-Through Share Financing
-  url: https://www.globenewswire.com/news-release/2026/11/04/3395695/0/en/osisko-metals-closes-c-25-million-flow-through-share-financing.html
-  source: globenewswire
-  date_found: '2026-11-05'
-  parsed_company: Osisko Metals
-  parsed_amount: $25M
-  parsed_round: null
-  status: pending
-- title: Oxford’s FluoRok raises €26.64 million to scale fluorochemical production
-    without hazardous hydrogen fluoride
-  url: https://www.eu-startups.com/2026/11/oxfords-fluorok-raises-e26-64-million-to-scale-fluorochemical-production-without-the-hazardous-hydrogen-fluoride/
-  source: eu-startups
-  date_found: '2026-11-05'
-  parsed_company: Oxford’s FluoRok
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Harbinger raises $240M after expanding into defense
-  url: https://techcrunch.com/2026/11/05/harbinger-raises-240m-after-expanding-into-defense/
-  source: techcrunch
-  date_found: '2026-11-05'
-  parsed_company: Harbinger
-  parsed_amount: $240M
-  parsed_round: null
-  status: pending
-- title: 'Sector Snapshot: Construction Robotics Funding Soars To $1.6B, Tripling
-    Previous Peak'
-  url: https://news.crunchbase.com/venture/sector-snapshot-2026-construction-robotics-funding-soars-bedrock/
-  source: crunchbase
-  date_found: '2026-11-05'
-  parsed_company: null
-  parsed_amount: $1.6B
-  parsed_round: null
   status: pending
