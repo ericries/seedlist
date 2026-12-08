@@ -20,6 +20,14 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million
+  url: https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
+  source: techcrunch
+  date_found: '2026-12-08'
+  parsed_company: Grubhub co-founder’s AI-native food ordering startup Bites
+  parsed_amount: $6M
+  parsed_round: null
+  status: pending
 - title: Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall
     Street
   url: https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
@@ -854,15 +862,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-06'
   parsed_company: With a new equity round in sight, Candi Solar
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Bioliberty raises €2.95 million to bring its AI-powered rehabilitation technology
-    into the home
-  url: https://www.eu-startups.com/2026/11/bioliberty-raises-e2-95-million-to-bring-its-ai-powered-rehabilitation-technology-into-the-home/
-  source: eu-startups
-  date_found: '2026-11-06'
-  parsed_company: Bioliberty
   parsed_amount: null
   parsed_round: null
   status: pending
