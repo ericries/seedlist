@@ -28,6 +28,31 @@ pending_rounds:
   parsed_amount: $6M
   parsed_round: null
   status: pending
+- title: Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after
+    last round
+  url: https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
+  source: techcrunch
+  date_found: '2026-12-08'
+  parsed_company: Robotics startup Mecka
+  parsed_amount: $126M
+  parsed_round: null
+  status: pending
+- title: Concept raises $18M to teach AI agents how to be good coworkers
+  url: https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
+  source: techcrunch
+  date_found: '2026-12-08'
+  parsed_company: Concept
+  parsed_amount: $18M
+  parsed_round: null
+  status: pending
+- title: 'The New York Tech Daily Funding Report: 12/8/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/
+  source: alleywatch
+  date_found: '2026-12-08'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall
     Street
   url: https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
@@ -836,32 +861,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-06'
   parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: DefenceTech unicorn TEKEVER strengthens Nordic ambitions amid €520 million
-    funding round
-  url: https://www.eu-startups.com/2026/11/defencetech-unicorn-tekever-strengthens-nordic-ambitions-amid-e520-million-funding-round/
-  source: eu-startups
-  date_found: '2026-11-06'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'OPINION: Europe’s quantum startups need more than research funding'
-  url: https://www.eu-startups.com/2026/11/opinion-europes-quantum-startups-need-more-than-research-funding/
-  source: eu-startups
-  date_found: '2026-11-06'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: With a new equity round in sight, Candi Solar secures €44 million for solar
-    projects in India
-  url: https://www.eu-startups.com/2026/11/with-a-new-equity-round-in-sight-candi-solar-secures-e44-million-for-solar-projects-in-india/
-  source: eu-startups
-  date_found: '2026-11-06'
-  parsed_company: With a new equity round in sight, Candi Solar
   parsed_amount: null
   parsed_round: null
   status: pending
