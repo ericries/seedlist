@@ -20,6 +20,32 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record
+    Level
+  url: https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/
+  source: crunchbase
+  date_found: '2026-12-10'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: 'Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes
+    Money If It Finds Savings'
+  url: https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/
+  source: crunchbase
+  date_found: '2026-12-10'
+  parsed_company: Lenora Health
+  parsed_amount: $7.5M
+  parsed_round: null
+  status: pending
+- title: 'The New York Tech Daily Funding Report: 12/10/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/
+  source: alleywatch
+  date_found: '2026-12-10'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months
   url: https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/
   source: techcrunch
@@ -832,33 +858,6 @@ pending_rounds:
   source: techcrunch
   date_found: '2026-11-10'
   parsed_company: Proximal Ventures
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'Series A In 2026: Capital Is Flowing Faster, But Fewer Startups Are Making
-    The Cut'
-  url: https://news.crunchbase.com/venture/series-a-2026-startup-capital-up-deals-steady/
-  source: crunchbase
-  date_found: '2026-11-09'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: Series A
-  status: pending
-- title: Jülich-based SRTD Biotech secures €31.5 million to develop precision mRNA
-    therapies targeting diseased cells
-  url: https://www.eu-startups.com/2026/11/julich-based-srtd-biotech-secures-e31-5-million-to-develop-precision-mrna-therapies-targeting-diseased-cells/
-  source: eu-startups
-  date_found: '2026-11-09'
-  parsed_company: Jülich-based SRTD Biotech
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: France’s Calogena secures €40 million EU grant to build its first commercial
-    nuclear reactor
-  url: https://www.eu-startups.com/2026/11/frances-calogena-secures-e40-million-eu-grant-to-build-its-first-commercial-nuclear-reactor/
-  source: eu-startups
-  date_found: '2026-11-09'
-  parsed_company: France’s Calogena
   parsed_amount: null
   parsed_round: null
   status: pending
