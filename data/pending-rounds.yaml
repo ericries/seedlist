@@ -20,6 +20,63 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months
+  url: https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/
+  source: techcrunch
+  date_found: '2026-12-09'
+  parsed_company: AI search startup Exa
+  parsed_amount: $500M
+  parsed_round: null
+  status: pending
+- title: Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
+  url: https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/
+  source: techcrunch
+  date_found: '2026-12-09'
+  parsed_company: Founder who sold Fig to Amazon
+  parsed_amount: $41M
+  parsed_round: null
+  status: pending
+- title: Karta raises $50M Series B to help rich foreigners use American credit cards
+  url: https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/
+  source: techcrunch
+  date_found: '2026-12-09'
+  parsed_company: Karta
+  parsed_amount: $50M
+  parsed_round: Series B
+  status: pending
+- title: AgentPhone raises $4.5M to give AI agents their own phone numbers
+  url: https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/
+  source: techcrunch
+  date_found: '2026-12-09'
+  parsed_company: AgentPhone
+  parsed_amount: $4.5M
+  parsed_round: null
+  status: pending
+- title: Quantum Startup Funding Hits All-Time High
+  url: https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/
+  source: crunchbase
+  date_found: '2026-12-09'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Along With Frontier Labs, These Are The Other Leading Startup Sectors Where
+    Funding More Than Doubled In 2026
+  url: https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/
+  source: crunchbase
+  date_found: '2026-12-09'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: 'The New York Tech Daily Funding Report: 12/9/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-9-2026/
+  source: alleywatch
+  date_found: '2026-12-09'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million
   url: https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
   source: techcrunch
@@ -802,65 +859,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-09'
   parsed_company: France’s Calogena
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Marble Imaging raises €6 million to build Germany’s first commercial very-high-resolution
-    satellite constellation
-  url: https://www.eu-startups.com/2026/11/marble-imaging-raises-e6-million-to-build-germanys-first-commercial-very-high-resolution-satellite-constellation/
-  source: eu-startups
-  date_found: '2026-11-09'
-  parsed_company: Marble Imaging
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'The Weekly Notable Startup Funding Report: 11/9/26'
-  url: https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-9-26/
-  source: alleywatch
-  date_found: '2026-11-08'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Physicl raises $10M to make the digital world real enough for robots
-  url: https://techcrunch.com/2026/11/06/physicl-raises-10m-to-make-the-digital-world-real-enough-for-robots/
-  source: techcrunch
-  date_found: '2026-11-06'
-  parsed_company: Physicl
-  parsed_amount: $10M
-  parsed_round: null
-  status: pending
-- title: 'The Week’s 10 Biggest Funding Rounds: AI, Defense And Space Tech Lead For
-    Large Rounds'
-  url: https://news.crunchbase.com/venture/biggest-startup-rounds-ai-defense-space-tech-shield-zipline/
-  source: crunchbase
-  date_found: '2026-11-06'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation
-  url: https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/
-  source: techcrunch
-  date_found: '2026-11-06'
-  parsed_company: OpenAI reportedly
-  parsed_amount: $11B
-  parsed_round: null
-  status: pending
-- title: 'The New York Tech Daily Funding Report: 11/6/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-6-2026/
-  source: alleywatch
-  date_found: '2026-11-06'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Weekly funding round-up! All of the European startup funding rounds we tracked
-    this week (Nov. 02– Nov. 06)
-  url: https://www.eu-startups.com/2026/11/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-nov-02-nov-06/
-  source: eu-startups
-  date_found: '2026-11-06'
-  parsed_company: null
   parsed_amount: null
   parsed_round: null
   status: pending
