@@ -20,6 +20,14 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: 'The Weekly Notable Startup Funding Report: 12/7/26'
+  url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/
+  source: alleywatch
+  date_found: '2026-12-14'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: 'Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors
     Place Their Bets In 2027?'
   url: https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/
@@ -852,13 +860,5 @@ pending_rounds:
   date_found: '2026-11-11'
   parsed_company: Nubank Alum
   parsed_amount: $14M
-  parsed_round: null
-  status: pending
-- title: 'The New York Tech Daily Funding Report: 11/11/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-11-2026/
-  source: alleywatch
-  date_found: '2026-11-11'
-  parsed_company: null
-  parsed_amount: null
   parsed_round: null
   status: pending
