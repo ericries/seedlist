@@ -20,8 +20,56 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Freebuff raises $15M as it bets ads can pay for free AI tools
+  url: https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
+  source: techcrunch
+  date_found: '2026-12-15'
+  parsed_company: Freebuff
+  parsed_amount: $15M
+  parsed_round: null
+  status: pending
+- title: Shine Fusion raises over $300M for its unorthodox path to fusion power
+  url: https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/
+  source: techcrunch
+  date_found: '2026-12-15'
+  parsed_company: Shine Fusion
+  parsed_amount: $300M
+  parsed_round: null
+  status: pending
 - title: 'The Weekly Notable Startup Funding Report: 12/7/26'
   url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/
+  source: alleywatch
+  date_found: '2026-12-14'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Perplexity raises at $35B valuation with participation from Nvidia
+  url: https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/
+  source: techcrunch
+  date_found: '2026-12-14'
+  parsed_company: Perplexity
+  parsed_amount: $35B
+  parsed_round: null
+  status: pending
+- title: ClickHouse raises $500M at $25B valuation from Goldman Sachs
+  url: https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/
+  source: techcrunch
+  date_found: '2026-12-14'
+  parsed_company: ClickHouse
+  parsed_amount: $500M
+  parsed_round: null
+  status: pending
+- title: Kara raises $8.2M to cool AI chips with lab-grown diamonds
+  url: https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+  source: techcrunch
+  date_found: '2026-12-14'
+  parsed_company: Kara
+  parsed_amount: $8.2M
+  parsed_round: null
+  status: pending
+- title: The November 2026 US Venture Capital Funding Report
+  url: https://alleywatch.com/2026/12/us-venture-capital-statistics-november-2026/
   source: alleywatch
   date_found: '2026-12-14'
   parsed_company: null
@@ -809,56 +857,4 @@ pending_rounds:
   parsed_company: Indian chip startup Bharat Semi
   parsed_amount: $24M
   parsed_round: Seed
-  status: pending
-- title: 'The Week’s 10 Biggest Funding Rounds: Agentic AI And Infrastructure Are
-    Still On A Roll'
-  url: https://news.crunchbase.com/venture/biggest-startup-funding-rounds-agentic-ai-infrastructure-mirendil-mercor/
-  source: crunchbase
-  date_found: '2026-11-13'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders
-    say
-  url: https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/
-  source: techcrunch
-  date_found: '2026-11-13'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'Crunchbase Data: Nvidia’s Startup Funding Deals Hit A Record. What’s Next
-    After Huang?'
-  url: https://news.crunchbase.com/venture/huang-nvda-ai-startup-funding-record-2026/
-  source: crunchbase
-  date_found: '2026-11-13'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'The New York Tech Daily Funding Report: 11/13/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-13-2026/
-  source: alleywatch
-  date_found: '2026-11-13'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'The New York Tech Daily Funding Report: 11/12/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-12-2026/
-  source: alleywatch
-  date_found: '2026-11-12'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'Exclusive: Nubank Alum Raises $14M For Colombia’s Palomma To Tackle Rent
-    Payments, Landlord Financing'
-  url: https://news.crunchbase.com/fintech/nubank-alum-colombia-startup-palomma-ai-rental-services/
-  source: crunchbase
-  date_found: '2026-11-11'
-  parsed_company: Nubank Alum
-  parsed_amount: $14M
-  parsed_round: null
   status: pending
