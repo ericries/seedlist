@@ -36,6 +36,31 @@ pending_rounds:
   parsed_amount: $300M
   parsed_round: null
   status: pending
+- title: Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation
+  url: https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/
+  source: techcrunch
+  date_found: '2026-12-15'
+  parsed_company: Goodfire, one of OpenAI’s safety auditors,
+  parsed_amount: $200M
+  parsed_round: null
+  status: pending
+- title: As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only
+    fund
+  url: https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/
+  source: techcrunch
+  date_found: '2026-12-15'
+  parsed_company: As Stripe shows no signs of an IPO, Sequoia
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: 'The New York Tech Daily Funding Report: 12/15/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/
+  source: alleywatch
+  date_found: '2026-12-15'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: 'The Weekly Notable Startup Funding Report: 12/7/26'
   url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-7-26-2/
   source: alleywatch
@@ -832,29 +857,4 @@ pending_rounds:
   parsed_company: null
   parsed_amount: null
   parsed_round: null
-  status: pending
-- title: Live Oak Bancshares, Inc. Closes Depositary Share Offering
-  url: https://www.globenewswire.com/news-release/2026/11/12/3402271/36594/en/live-oak-bancshares-inc-closes-depositary-share-offering.html
-  source: globenewswire
-  date_found: '2026-11-15'
-  parsed_company: Live Oak Bancshares, Inc.
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'The Weekly Notable Startup Funding Report: 11/16/26'
-  url: https://alleywatch.com/2026/11/the-weekly-notable-startup-funding-report-11-16-26/
-  source: alleywatch
-  date_found: '2026-11-15'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI
-    sensor market
-  url: https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/
-  source: techcrunch
-  date_found: '2026-11-15'
-  parsed_company: Indian chip startup Bharat Semi
-  parsed_amount: $24M
-  parsed_round: Seed
   status: pending
