@@ -28,6 +28,14 @@ pending_rounds:
   parsed_amount: $100M
   parsed_round: Series C
   status: pending
+- title: 'The New York Tech Daily Funding Report: 12/17/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/
+  source: alleywatch
+  date_found: '2026-12-17'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Australian Oilseeds Holdings Limited Announces 80-for-1 Share Consolidation
     Effective December 18, 2026
   url: https://www.globenewswire.com/news-release/2026/12/16/3422954/0/en/australian-oilseeds-holdings-limited-announces-80-for-1-share-consolidation-effective-december-18-2026.html
@@ -847,13 +855,5 @@ pending_rounds:
   date_found: '2026-11-17'
   parsed_company: null
   parsed_amount: $3.5B
-  parsed_round: null
-  status: pending
-- title: Genesis AI raises $500M to deploy glove-wearing robots
-  url: https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/
-  source: techcrunch
-  date_found: '2026-11-17'
-  parsed_company: Genesis AI
-  parsed_amount: $500M
   parsed_round: null
   status: pending
