@@ -29,6 +29,60 @@ pending_rounds:
   parsed_amount: null
   parsed_round: Series A
   status: pending
+- title: 'The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday
+    Lineup'
+  url: https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/
+  source: crunchbase
+  date_found: '2026-12-18'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Weekly funding round-up! All of the European startup funding rounds we tracked
+    this week (Dec. 14 – Dec. 18)
+  url: https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-14-dec-18/
+  source: eu-startups
+  date_found: '2026-12-18'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: With over 1,000 corporate customers, simpleclub secures €10 million to accelerate
+    US expansion
+  url: https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/
+  source: eu-startups
+  date_found: '2026-12-18'
+  parsed_company: With over 1,000 corporate customers, simpleclub
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Swedish marine technology company Candela secures €25 million to tackle urban
+    congestion
+  url: https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/
+  source: eu-startups
+  date_found: '2026-12-18'
+  parsed_company: Swedish marine technology company Candela
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Munich-based enmacc secures €75 million to accelerate the digitalisation
+    of Europe’s energy trading markets
+  url: https://www.eu-startups.com/2026/12/munich-based-enmacc-secures-e75-million-to-accelerate-the-digitalisation-of-europes-energy-trading-markets/
+  source: eu-startups
+  date_found: '2026-12-18'
+  parsed_company: Munich-based enmacc
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: 'Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million
+    for sovereign AI defences'
+  url: https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/
+  source: eu-startups
+  date_found: '2026-12-18'
+  parsed_company: 'Breaking Europe’s dependence on US cybertech: Sablefell'
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Crux raises $100M Series C to help finance energy for the AI buildout
   url: https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/
   source: techcrunch
@@ -42,6 +96,15 @@ pending_rounds:
   source: alleywatch
   date_found: '2026-12-17'
   parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Irish investor Yield Lab Europe raises €50 million to back the next generation
+    of AgriFoodTech startups
+  url: https://www.eu-startups.com/2026/12/irish-investor-yield-lab-europe-raises-e50-million-to-back-the-next-generation-of-agrifoodtech-startups/
+  source: eu-startups
+  date_found: '2026-12-17'
+  parsed_company: Irish investor Yield Lab Europe
   parsed_amount: null
   parsed_round: null
   status: pending
@@ -797,64 +860,4 @@ pending_rounds:
   parsed_company: Bulgaria’s first unicorn Payhawk
   parsed_amount: null
   parsed_round: Series C
-  status: pending
-- title: French frugal AI infrastructure startup MountAIn raises €7.3 million to bring
-    advanced AI to sub-€9 chips
-  url: https://www.eu-startups.com/2026/11/french-frugal-ai-infrastructure-startup-mountain-raises-e7-3-million-to-bring-advanced-ai-to-sub-e9-chips/
-  source: eu-startups
-  date_found: '2026-11-18'
-  parsed_company: French frugal AI infrastructure startup MountAIn
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Meatable co-founder’s new firm Iconic raises €9.1 million to build AI operating
-    system for large capital projects
-  url: https://www.eu-startups.com/2026/11/meatable-co-founders-new-firm-iconic-raises-e9-1-million-to-build-ai-operating-system-for-large-capital-projects/
-  source: eu-startups
-  date_found: '2026-11-18'
-  parsed_company: Meatable co-founder’s new firm Iconic
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: London’s Perry AI raises €2 million to bring AI-powered legal intelligence
-    to private capital funds
-  url: https://www.eu-startups.com/2026/11/londons-perry-ai-raises-e2-million-to-bring-ai-powered-legal-intelligence-to-private-capital-funds/
-  source: eu-startups
-  date_found: '2026-11-18'
-  parsed_company: London’s Perry AI
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Model ML raises $250M to automate investment banking grunt work
-  url: https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/
-  source: techcrunch
-  date_found: '2026-11-17'
-  parsed_company: Model ML
-  parsed_amount: $250M
-  parsed_round: null
-  status: pending
-- title: Pedestal AI raises $4.7 million to agentify the supply chain
-  url: https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/
-  source: techcrunch
-  date_found: '2026-11-17'
-  parsed_company: Pedestal AI
-  parsed_amount: $4.7M
-  parsed_round: null
-  status: pending
-- title: Voyage Labs raises $12 million for a specialized AI travel assistant
-  url: https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/
-  source: techcrunch
-  date_found: '2026-11-17'
-  parsed_company: Voyage Labs
-  parsed_amount: $12M
-  parsed_round: null
-  status: pending
-- title: Isomorphic Labs raises $5B as it looks to take drug candidates to clinical
-    trials
-  url: https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/
-  source: techcrunch
-  date_found: '2026-11-17'
-  parsed_company: Isomorphic Labs
-  parsed_amount: $5B
-  parsed_round: null
   status: pending
