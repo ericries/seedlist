@@ -20,6 +20,15 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Devon Announces Mandatory Conversion of 8 1/8% Series A Cumulative Perpetual
+    Convertible Preferred Stock
+  url: https://www.globenewswire.com/news-release/2026/12/18/3424317/0/en/devon-announces-mandatory-conversion-of-8-1-8-series-a-cumulative-perpetual-convertible-preferred-stock.html
+  source: globenewswire
+  date_found: '2026-12-19'
+  parsed_company: Devon
+  parsed_amount: null
+  parsed_round: Series A
+  status: pending
 - title: How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s
     Revenue Will Stick
   url: https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/
@@ -851,13 +860,4 @@ pending_rounds:
   parsed_company: Ireland’s Disseqt AI
   parsed_amount: null
   parsed_round: null
-  status: pending
-- title: Bulgaria’s first unicorn Payhawk raises €255.14 million at €1.82 billion
-    valuation in Goldman Sachs-led Series C round
-  url: https://www.eu-startups.com/2026/11/bulgarias-first-unicorn-payhawk-raises-e255-14-million-at-e1-82-billion-valuation-to-build-a-global-finance-os-for-the-ai-era/
-  source: eu-startups
-  date_found: '2026-11-18'
-  parsed_company: Bulgaria’s first unicorn Payhawk
-  parsed_amount: null
-  parsed_round: Series C
   status: pending
