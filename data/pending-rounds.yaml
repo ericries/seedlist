@@ -20,6 +20,14 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: 'The Weekly Notable Startup Funding Report: 12/21/26'
+  url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/
+  source: alleywatch
+  date_found: '2026-12-21'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Devon Announces Mandatory Conversion of 8 1/8% Series A Cumulative Perpetual
     Convertible Preferred Stock
   url: https://www.globenewswire.com/news-release/2026/12/18/3424317/0/en/devon-announces-mandatory-conversion-of-8-1-8-series-a-cumulative-perpetual-convertible-preferred-stock.html
@@ -851,13 +859,5 @@ pending_rounds:
   date_found: '2026-11-18'
   parsed_company: India’s Humyn Labs
   parsed_amount: $47M
-  parsed_round: null
-  status: pending
-- title: 'The New York Tech Daily Funding Report: 11/18/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-18-2026/
-  source: alleywatch
-  date_found: '2026-11-18'
-  parsed_company: null
-  parsed_amount: null
   parsed_round: null
   status: pending
