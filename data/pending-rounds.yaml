@@ -28,6 +28,33 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: As European mobility VC funding hits a seven-year low, EIT Urban Mobility
+    outlines €16 million funding opportunity
+  url: https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/
+  source: eu-startups
+  date_found: '2026-12-21'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone
+    into a data centre
+  url: https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/
+  source: eu-startups
+  date_found: '2026-12-21'
+  parsed_company: Dutch AI startup Desert Ant Labs
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating
+    SiC wafers
+  url: https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/
+  source: eu-startups
+  date_found: '2026-12-21'
+  parsed_company: Sweden’s TekSiC
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Devon Announces Mandatory Conversion of 8 1/8% Series A Cumulative Perpetual
     Convertible Preferred Stock
   url: https://www.globenewswire.com/news-release/2026/12/18/3424317/0/en/devon-announces-mandatory-conversion-of-8-1-8-series-a-cumulative-perpetual-convertible-preferred-stock.html
@@ -832,32 +859,5 @@ pending_rounds:
   date_found: '2026-11-19'
   parsed_company: null
   parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Mistral blazes ahead with an additional €100 million to their Series D by
-    T.Capital
-  url: https://www.eu-startups.com/2026/11/mistral-balzes-ahead-with-an-additional-e100-million-to-their-series-d-by-t-capital/
-  source: eu-startups
-  date_found: '2026-11-19'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: Series D
-  status: pending
-- title: Munich-based Vetaion raises €5.7 million to automate control cabinet manufacturing
-    with AI and robotics
-  url: https://www.eu-startups.com/2026/11/munich-based-vetaion-raises-e5-7-million-to-automate-control-cabinet-manufacturing-with-ai-and-robotics/
-  source: eu-startups
-  date_found: '2026-11-19'
-  parsed_company: Munich-based Vetaion
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: India’s Humyn Labs raises $47M to feed US robotics companies the data they
-    need
-  url: https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/
-  source: techcrunch
-  date_found: '2026-11-18'
-  parsed_company: India’s Humyn Labs
-  parsed_amount: $47M
   parsed_round: null
   status: pending
