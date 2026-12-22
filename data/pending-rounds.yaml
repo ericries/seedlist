@@ -55,6 +55,14 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: 'The New York Tech Daily Funding Report: 12/21/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-21-2026/
+  source: alleywatch
+  date_found: '2026-12-21'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Devon Announces Mandatory Conversion of 8 1/8% Series A Cumulative Perpetual
     Convertible Preferred Stock
   url: https://www.globenewswire.com/news-release/2026/12/18/3424317/0/en/devon-announces-mandatory-conversion-of-8-1-8-series-a-cumulative-perpetual-convertible-preferred-stock.html
@@ -851,13 +859,5 @@ pending_rounds:
   date_found: '2026-11-19'
   parsed_company: Former Alibaba exec’s Everful
   parsed_amount: $48.5M
-  parsed_round: null
-  status: pending
-- title: 'The New York Tech Daily Funding Report: 11/19/2026'
-  url: https://alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-19-2026/
-  source: alleywatch
-  date_found: '2026-11-19'
-  parsed_company: null
-  parsed_amount: null
   parsed_round: null
   status: pending
