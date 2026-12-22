@@ -20,6 +20,51 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: SAP looks to acquire French AI scaleup Pigment following its €233 million
+    Series E
+  url: https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/
+  source: eu-startups
+  date_found: '2026-12-22'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: Series E
+  status: pending
+- title: Lord of the Rings-inspired Earendil raises €23 million for open-source AI
+    agents
+  url: https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/
+  source: eu-startups
+  date_found: '2026-12-22'
+  parsed_company: Lord of the Rings-inspired Earendil
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Quantum Systems raises additional Series D capital with €10 billion valuation
+    to become Germany’s fourth ‘decacorn’
+  url: https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/
+  source: eu-startups
+  date_found: '2026-12-22'
+  parsed_company: Quantum Systems
+  parsed_amount: null
+  parsed_round: Series D
+  status: pending
+- title: Delft-based OASYS NOW raises €3 million to help hospitals unlock patient
+    data without sharing identities
+  url: https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/
+  source: eu-startups
+  date_found: '2026-12-22'
+  parsed_company: Delft-based OASYS NOW
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital
+    infections with anti-biofilm coatings
+  url: https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/
+  source: eu-startups
+  date_found: '2026-12-22'
+  parsed_company: Stockholm’s CytaCoat
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: 'The Weekly Notable Startup Funding Report: 12/21/26'
   url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/
   source: alleywatch
@@ -814,50 +859,5 @@ pending_rounds:
   date_found: '2026-11-20'
   parsed_company: null
   parsed_amount: $400M
-  parsed_round: null
-  status: pending
-- title: Weekly funding round-up! All of the European startup funding rounds we tracked
-    this week (Nov.16 – Nov.20)
-  url: https://www.eu-startups.com/2026/11/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-nov-16-nov-20/
-  source: eu-startups
-  date_found: '2026-11-20'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Archer raises €9.1 million to deploy AI recruiting agents for employers and
-    job seekers
-  url: https://www.eu-startups.com/2026/11/london-based-archer-raises-e9-1-million-to-deploy-ai-recruiting-agents-for-employers-and-job-seekers/
-  source: eu-startups
-  date_found: '2026-11-20'
-  parsed_company: Archer
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Following €1 billion funding round, Quantum Systems commits over €10 million
-    to expand drone support in Ukraine
-  url: https://www.eu-startups.com/2026/11/following-e1-billion-funding-round-quantum-systems-commits-over-e10-million-to-expand-drone-support-in-ukraine/
-  source: eu-startups
-  date_found: '2026-11-20'
-  parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Madrid-based Wilco secures €2.5 million to scale its AI patient follow-up
-    platform across Europe
-  url: https://www.eu-startups.com/2026/11/madrid-based-wilco-secures-e2-5-million-to-scale-its-ai-patient-follow-up-platform-across-europe/
-  source: eu-startups
-  date_found: '2026-11-20'
-  parsed_company: Madrid-based Wilco
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese
-    factories
-  url: https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/
-  source: techcrunch
-  date_found: '2026-11-19'
-  parsed_company: Former Alibaba exec’s Everful
-  parsed_amount: $48.5M
   parsed_round: null
   status: pending
