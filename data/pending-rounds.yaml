@@ -65,6 +65,15 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: AI startup Petrichor raises €2.6 million in record-breaking Western Balkan
+    pre-Seed round
+  url: https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/
+  source: eu-startups
+  date_found: '2026-12-22'
+  parsed_company: AI startup Petrichor
+  parsed_amount: null
+  parsed_round: Pre-Seed
+  status: pending
 - title: 'The Weekly Notable Startup Funding Report: 12/21/26'
   url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/
   source: alleywatch
@@ -850,14 +859,5 @@ pending_rounds:
   date_found: '2026-11-23'
   parsed_company: Paris-based HoloSolis
   parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: 'The Week’s 10 Biggest Funding Rounds: $400M For Neurotech Leads, Followed
-    By Big Deals For AI, Fintech, Biotech And More'
-  url: https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/
-  source: crunchbase
-  date_found: '2026-11-20'
-  parsed_company: null
-  parsed_amount: $400M
   parsed_round: null
   status: pending
