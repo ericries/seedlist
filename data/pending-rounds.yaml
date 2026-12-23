@@ -29,6 +29,23 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026
+  url: https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/
+  source: crunchbase
+  date_found: '2026-12-23'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Bionic hand developer BionIT Labs raises €6.7 million to bring its technology
+    to humanoid robots
+  url: https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/
+  source: eu-startups
+  date_found: '2026-12-23'
+  parsed_company: Bionic hand developer BionIT Labs
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: SAP looks to acquire French AI scaleup Pigment following its €233 million
     Series E
   url: https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/
@@ -840,24 +857,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-23'
   parsed_company: Theseus Robotics
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: London-based Acorda raises €2.15 million to help banks detect payment scams
-    before money moves
-  url: https://www.eu-startups.com/2026/11/london-based-acorda-raises-e2-15-million-to-help-banks-detect-payment-scams-before-money-moves/
-  source: eu-startups
-  date_found: '2026-11-23'
-  parsed_company: London-based Acorda
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Swiss startup coprod raises €5.45 million to solve “integration hell” in
-    robotics and physical AI hardware
-  url: https://www.eu-startups.com/2026/11/swiss-startup-coprod-raises-e5-45-million-to-solve-integration-hell-in-robotics-and-physical-ai-hardware/
-  source: eu-startups
-  date_found: '2026-11-23'
-  parsed_company: Swiss startup coprod
   parsed_amount: null
   parsed_round: null
   status: pending
