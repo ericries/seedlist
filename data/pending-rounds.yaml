@@ -46,6 +46,14 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: 'The New York Tech Daily Funding Report: 12/23/2026'
+  url: https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-23-2026/
+  source: alleywatch
+  date_found: '2026-12-23'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: SAP looks to acquire French AI scaleup Pigment following its €233 million
     Series E
   url: https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/
@@ -848,15 +856,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-23'
   parsed_company: UK-based Agon
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Theseus Robotics secures €455k to put robots to work in supermarkets across
-    Europe and US
-  url: https://www.eu-startups.com/2026/11/theseus-robotics-secures-e455k-to-put-robots-to-work-in-supermarkets-across-europe-and-us/
-  source: eu-startups
-  date_found: '2026-11-23'
-  parsed_company: Theseus Robotics
   parsed_amount: null
   parsed_round: null
   status: pending
