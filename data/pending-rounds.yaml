@@ -20,6 +20,15 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Sweden’s Einride secures over €18.72 million in non-dilutive financing backed
+    by a new customer contract
+  url: https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/
+  source: eu-startups
+  date_found: '2026-12-23'
+  parsed_company: Sweden’s Einride
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: SAP looks to acquire French AI scaleup Pigment following its €233 million
     Series E
   url: https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/
@@ -849,15 +858,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-23'
   parsed_company: Swiss startup coprod
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Paris-based HoloSolis raises over €15 million to advance €1 billion solar
-    gigafactory in France
-  url: https://www.eu-startups.com/2026/11/paris-based-holosolis-raises-over-e15-million-to-advance-e1-billion-solar-gigafactory-in-france/
-  source: eu-startups
-  date_found: '2026-11-23'
-  parsed_company: Paris-based HoloSolis
   parsed_amount: null
   parsed_round: null
   status: pending
