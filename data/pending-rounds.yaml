@@ -20,6 +20,15 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: SUNation Energy Closes Registered Direct Offering With Institutional Investment
+    From Key Pending Merger Partner Stockholder Lion Point Capital
+  url: https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html
+  source: globenewswire
+  date_found: '2026-12-24'
+  parsed_company: SUNation Energy
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Sweden’s Einride secures over €18.72 million in non-dilutive financing backed
     by a new customer contract
   url: https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/
@@ -847,15 +856,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-23'
   parsed_company: German startup Playbook
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: UK-based Agon raises €63.98 million at €411.3 million valuation to build
-    Europe’s sovereign defence AI infrastructure
-  url: https://www.eu-startups.com/2026/11/uk-based-agon-raises-e63-98-million-at-e411-3-million-valuation-to-build-europes-sovereign-defence-ai-infrastructure/
-  source: eu-startups
-  date_found: '2026-11-23'
-  parsed_company: UK-based Agon
   parsed_amount: null
   parsed_round: null
   status: pending
