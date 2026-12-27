@@ -20,6 +20,14 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: 'The Weekly Notable Startup Funding Report: 12/28/26'
+  url: https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/
+  source: alleywatch
+  date_found: '2026-12-27'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: SUNation Energy Closes Registered Direct Offering With Institutional Investment
     From Key Pending Merger Partner Stockholder Lion Point Capital
   url: https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html
@@ -847,15 +855,6 @@ pending_rounds:
   source: alleywatch
   date_found: '2026-11-23'
   parsed_company: null
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: German startup Playbook secures €8 million to help pharma companies deploy
-    AI safely
-  url: https://www.eu-startups.com/2026/11/german-startup-playbook-secures-e8-million-to-help-pharma-companies-deploy-ai-safely/
-  source: eu-startups
-  date_found: '2026-11-23'
-  parsed_company: German startup Playbook
   parsed_amount: null
   parsed_round: null
   status: pending
