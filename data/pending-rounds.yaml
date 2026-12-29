@@ -20,6 +20,23 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance
+  url: https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/
+  source: crunchbase
+  date_found: '2026-12-29'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards
+    its €2.4 million funding target
+  url: https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/
+  source: eu-startups
+  date_found: '2026-12-29'
+  parsed_company: UK subsea DefenceTech firm Ray Systems
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records
     In 2026
   url: https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/
@@ -838,24 +855,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-24'
   parsed_company: Amsterdam’s Good Heat
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Maple raises $5.3M to build AI products that protect your data, even from
-    itself
-  url: https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/
-  source: techcrunch
-  date_found: '2026-11-24'
-  parsed_company: Maple
-  parsed_amount: $5.3M
-  parsed_round: null
-  status: pending
-- title: Bcomp secures €20 million from EIB to scale flax fibre-based alternatives
-    to carbon fibre, glass fibre and plastics
-  url: https://www.eu-startups.com/2026/11/bcomp-secures-e20-million-from-eib-to-scale-flax-fibre-based-alternatives-to-carbon-fibre-glass-fibre-and-plastics/
-  source: eu-startups
-  date_found: '2026-11-24'
-  parsed_company: Bcomp
   parsed_amount: null
   parsed_round: null
   status: pending
