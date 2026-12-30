@@ -20,6 +20,32 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Physical AI startup Rerun reportedly raises €33 million as valuation nearly
+    triples
+  url: https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/
+  source: eu-startups
+  date_found: '2026-12-30'
+  parsed_company: Physical AI startup Rerun reportedly
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen
+    heating to factories
+  url: https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/
+  source: eu-startups
+  date_found: '2026-12-30'
+  parsed_company: Germany’s HYTING
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Italy’s Space Factory raises €2.4 million to develop its satellite programme
+  url: https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/
+  source: eu-startups
+  date_found: '2026-12-30'
+  parsed_company: Italy’s Space Factory
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance
   url: https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/
   source: crunchbase
@@ -828,33 +854,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-25'
   parsed_company: Payhawk and Dronamics backer Eleven
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: London-based Bound secures €45.72 million debt facility for its AI-powered
-    FX risk management platform
-  url: https://www.eu-startups.com/2026/11/london-based-bound-secures-e45-68-million-debt-facility-for-its-ai-powered-fx-risk-management-platform/
-  source: eu-startups
-  date_found: '2026-11-25'
-  parsed_company: London-based Bound
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Salvia BioElectronics secures €25 million from EIB to tackle resistant migraine
-    with ultra-thin implants
-  url: https://www.eu-startups.com/2026/11/eindhovens-salvia-bioelectronics-secures-e25-million-from-eib-to-tackle-resistant-migraine-with-ultra-thin-implants/
-  source: eu-startups
-  date_found: '2026-11-25'
-  parsed_company: Salvia BioElectronics
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Amsterdam’s Good Heat raises €2 million to replace industrial gas-fired steam
-    boilers with heat batteries
-  url: https://www.eu-startups.com/2026/11/amsterdams-good-heat-raises-e2-million-to-replace-industrial-gas-fired-steam-boilers-with-heat-batteries/
-  source: eu-startups
-  date_found: '2026-11-24'
-  parsed_company: Amsterdam’s Good Heat
   parsed_amount: null
   parsed_round: null
   status: pending
