@@ -46,6 +46,42 @@ pending_rounds:
   parsed_amount: null
   parsed_round: null
   status: pending
+- title: Weekly funding round-up! All of the European startup funding rounds we tracked
+    this week (Dec. 21 – Dec. 31)
+  url: https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/
+  source: eu-startups
+  date_found: '2026-12-31'
+  parsed_company: null
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: British CleanTech startup Arenko raises €3.8 million as valuation approaches
+    €82 million, filings reveal
+  url: https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/
+  source: eu-startups
+  date_found: '2026-12-31'
+  parsed_company: British CleanTech startup Arenko
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot
+    to more maintenance technicians
+  url: https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/
+  source: eu-startups
+  date_found: '2026-12-31'
+  parsed_company: Barcelona-based Vocals
+  parsed_amount: null
+  parsed_round: null
+  status: pending
+- title: Krakow-based intoDNA raises €1 million to deliver decision-grade insights
+    into DNA damage and repair biology
+  url: https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/
+  source: eu-startups
+  date_found: '2026-12-31'
+  parsed_company: Krakow-based intoDNA
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Physical AI startup Rerun reportedly raises €33 million as valuation nearly
     triples
   url: https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/
@@ -817,42 +853,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-27'
   parsed_company: Zurich-based nextesy
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Profitable French startup Korben raises €10.2 million to give Europe control
-    over its robots’ brains
-  url: https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/
-  source: eu-startups
-  date_found: '2026-11-27'
-  parsed_company: Profitable French startup Korben
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin
-    assessment to cancer surgery
-  url: https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/
-  source: eu-startups
-  date_found: '2026-11-27'
-  parsed_company: Dutch startup SPCTR
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects
-    epileptic seizures during sleep
-  url: https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/
-  source: eu-startups
-  date_found: '2026-11-27'
-  parsed_company: Lisbon’s Lampsy Health
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Swiss startup Synature secures €5.48 million to turn animal sounds into actionable
-    biodiversity data using AI
-  url: https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/
-  source: eu-startups
-  date_found: '2026-11-26'
-  parsed_company: Swiss startup Synature
   parsed_amount: null
   parsed_round: null
   status: pending
