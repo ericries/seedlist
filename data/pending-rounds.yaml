@@ -20,6 +20,32 @@ pending_rounds:
   status: skipped
   skip_reason: public company equity offering and project financing, not a startup
     round
+- title: Blaize Closes $2.3 Million Senior Secured Convertible Note Financing
+  url: https://www.globenewswire.com/news-release/2026/12/31/3428704/0/en/blaize-closes-2-3-million-senior-secured-convertible-note-financing.html
+  source: globenewswire
+  date_found: '2026-12-31'
+  parsed_company: Blaize
+  parsed_amount: $2.3M
+  parsed_round: Convertible Note
+  status: pending
+- title: Bond Announces Up to $2.75 Million Private Placement with Long-Term Fundamental
+    Investors – Initiating a New Funding Strategy Through Cash Flow Breakeven
+  url: https://www.globenewswire.com/news-release/2026/12/30/3428520/0/en/bond-announces-up-to-2-75-million-private-placement-with-long-term-fundamental-investors-initiating-a-new-funding-strategy-through-cash-flow-breakeven.html
+  source: globenewswire
+  date_found: '2026-12-31'
+  parsed_company: Bond
+  parsed_amount: $2.75M
+  parsed_round: null
+  status: pending
+- title: French MedTech IMPLANET secures about €4.1 million for working capital and
+    international expansion
+  url: https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/
+  source: eu-startups
+  date_found: '2026-12-31'
+  parsed_company: French MedTech IMPLANET
+  parsed_amount: null
+  parsed_round: null
+  status: pending
 - title: Physical AI startup Rerun reportedly raises €33 million as valuation nearly
     triples
   url: https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/
@@ -827,33 +853,6 @@ pending_rounds:
   source: eu-startups
   date_found: '2026-11-26'
   parsed_company: Swiss startup Synature
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Warsaw-based WaterSense secures €5.75 million to make sense of Europe’s water
-    using AI and satellite data
-  url: https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/
-  source: eu-startups
-  date_found: '2026-11-26'
-  parsed_company: Warsaw-based WaterSense
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: ARK Capture Solutions raises over €5.4 million to scale all-electric CO2
-    capture from industrial flue gases
-  url: https://www.eu-startups.com/2026/11/ark-capture-solutions-raises-over-e5-4-million-to-scale-all-electric-co2-capture-from-industrial-flue-gases/
-  source: eu-startups
-  date_found: '2026-11-26'
-  parsed_company: ARK Capture Solutions
-  parsed_amount: null
-  parsed_round: null
-  status: pending
-- title: Payhawk and Dronamics backer Eleven secures €57 million first close of its
-    fourth fund, targets €100 million
-  url: https://www.eu-startups.com/2026/11/payhawk-and-dronamics-backer-eleven-secures-e57-million-first-close-of-its-fourth-fund-targets-e100-million/
-  source: eu-startups
-  date_found: '2026-11-25'
-  parsed_company: Payhawk and Dronamics backer Eleven
   parsed_amount: null
   parsed_round: null
   status: pending
